@@ -1,0 +1,8 @@
+{
+  "name": "creatify",
+  "description": "The cinematic, brand-aware, creator-controlled UGC studio. Create scroll-stopping videos, images, and audio using the latest Gemini and Veo models.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
